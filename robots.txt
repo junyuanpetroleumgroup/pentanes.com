@@ -1,0 +1,3 @@
+User-agent: *
+     Allow: /
+     Sitemap: https://pentanes.com/sitemap.xml
