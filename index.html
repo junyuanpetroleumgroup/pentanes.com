@@ -196,11 +196,11 @@
                     <option value="tr">TR</option>
                     <option value="pt">PT</option>
                 </select>
-                <button onclick="openRfqModal('General Bulk Pentane Inquiry')"
+                <a href="#rfq" onclick="selectDirectProduct('General Bulk Pentane Inquiry')"
                         data-i18n="nav_cta"
                         class="bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold px-3 sm:px-4 py-2.5 rounded-xl shadow-sm transition-all cursor-pointer whitespace-nowrap">
-                    Request Bulk Quote
-                </button>
+                    Direct Export Desk
+                </a>
                 <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu"
                         class="lg:hidden p-2 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-100 cursor-pointer">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -239,11 +239,11 @@
                         Engineered for rigid PU/PIR insulation foam, EPS expandables, LNG precooling refrigerants, and petrochemical polymerization. Supplied globally in UN T11 ISO Tanks and 200L UN-certified steel drums.
                     </p>
                     <div class="flex flex-wrap gap-3 pt-2">
-                        <button onclick="openRfqModal('Bulk Pentane Contract / Spot Quote')"
+                        <a href="#rfq" onclick="selectDirectProduct('Bulk Pentane Contract / Spot Quote')"
                                 data-i18n="hero_btn_primary"
                                 class="bg-brand-green hover:bg-brand-greenDark text-brand-navyDark font-extrabold text-sm sm:text-base px-6 py-3.5 rounded-xl shadow-lg transition-all cursor-pointer">
                             Get Factory-Direct FOB / CIF Quote
-                        </button>
+                        </a>
                         <a href="#products"
                            data-i18n="hero_btn_secondary"
                            class="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-sm sm:text-base px-6 py-3.5 rounded-xl transition-all">
@@ -336,11 +336,11 @@
                     </dl>
                 </div>
                 <div class="mt-6 pt-4 border-t border-slate-100 flex gap-2">
-                    <button onclick="openRfqModal('Cyclopentane (CP 95% / 99%)')"
+                    <a href="#rfq" onclick="selectDirectProduct('Cyclopentane (CP >= 95% / 99%)')"
                             data-i18n="btn_quote_grade"
-                            class="w-full bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition-colors cursor-pointer">
+                            class="block text-center w-full bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition-colors cursor-pointer">
                         Request Quote &amp; COA
-                    </button>
+                    </a>
                 </div>
             </div>
 
@@ -377,11 +377,11 @@
                     </dl>
                 </div>
                 <div class="mt-6 pt-4 border-t border-slate-100 flex gap-2">
-                    <button onclick="openRfqModal('Isopentane (IP 95% / 99% / 99.5%)')"
+                    <a href="#rfq" onclick="selectDirectProduct('Isopentane (IP >= 95% / 99% / 99.5%)')"
                             data-i18n="btn_quote_grade"
-                            class="w-full bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition-colors cursor-pointer">
+                            class="block text-center w-full bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition-colors cursor-pointer">
                         Request Quote &amp; COA
-                    </button>
+                    </a>
                 </div>
             </div>
 
@@ -418,11 +418,11 @@
                     </dl>
                 </div>
                 <div class="mt-6 pt-4 border-t border-slate-100 flex gap-2">
-                    <button onclick="openRfqModal('n-Pentane (NP 95% / 99%)')"
+                    <a href="#rfq" onclick="selectDirectProduct('n-Pentane (NP >= 95% / 99%)')"
                             data-i18n="btn_quote_grade"
-                            class="w-full bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition-colors cursor-pointer">
+                            class="block text-center w-full bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold py-2.5 px-4 rounded-xl transition-colors cursor-pointer">
                         Request Quote &amp; COA
-                    </button>
+                    </a>
                 </div>
             </div>
         </div>
@@ -452,9 +452,9 @@
                             Boosts vapor pressure at low ambient temperatures, preventing cell shrinkage in commercial coolers and freezers.
                         </p>
                     </div>
-                    <button onclick="openRfqModal('Custom Blend: CP/IP 70:30')" data-i18n="blend_btn" class="mt-4 text-xs font-bold text-brand-navy hover:text-brand-green text-start cursor-pointer">
+                    <a href="#rfq" onclick="selectDirectProduct('Custom CP/IP Blend (e.g. 80:20 / 70:30)')" data-i18n="blend_btn" class="mt-4 text-xs font-bold text-brand-navy hover:text-brand-green text-start cursor-pointer">
                         Quote CP/IP 70:30 &rarr;
-                    </button>
+                    </a>
                 </div>
 
                 <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
@@ -465,9 +465,9 @@
                             Balances ultra-low thermal conductivity (&lambda;) with faster demold cycle times in automated cabinet foaming lines.
                         </p>
                     </div>
-                    <button onclick="openRfqModal('Custom Blend: CP/IP 80:20 or 85:15')" data-i18n="blend_btn" class="mt-4 text-xs font-bold text-brand-navy hover:text-brand-green text-start cursor-pointer">
+                    <a href="#rfq" onclick="selectDirectProduct('Custom CP/IP Blend (e.g. 80:20 / 70:30)')" data-i18n="blend_btn" class="mt-4 text-xs font-bold text-brand-navy hover:text-brand-green text-start cursor-pointer">
                         Quote CP/IP 80:20 &rarr;
-                    </button>
+                    </a>
                 </div>
 
                 <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
@@ -478,9 +478,9 @@
                             Engineered for metal-faced PIR/PUR construction panels requiring superior dimensional stability and fire-rating compliance.
                         </p>
                     </div>
-                    <button onclick="openRfqModal('Custom Blend: CP/NP 70:30 or 50:50')" data-i18n="blend_btn" class="mt-4 text-xs font-bold text-brand-navy hover:text-brand-green text-start cursor-pointer">
+                    <a href="#rfq" onclick="selectDirectProduct('Custom CP/NP or NP/IP Blend')" data-i18n="blend_btn" class="mt-4 text-xs font-bold text-brand-navy hover:text-brand-green text-start cursor-pointer">
                         Quote CP/NP Blend &rarr;
-                    </button>
+                    </a>
                 </div>
 
                 <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between">
@@ -491,9 +491,9 @@
                             Tailored volatility curve for expandable polystyrene bead suspension polymerization and board lamination.
                         </p>
                     </div>
-                    <button onclick="openRfqModal('Custom Blend: NP/IP 80:20 or 75:25')" data-i18n="blend_btn" class="mt-4 text-xs font-bold text-brand-navy hover:text-brand-green text-start cursor-pointer">
+                    <a href="#rfq" onclick="selectDirectProduct('Custom CP/NP or NP/IP Blend')" data-i18n="blend_btn" class="mt-4 text-xs font-bold text-brand-navy hover:text-brand-green text-start cursor-pointer">
                         Quote NP/IP Blend &rarr;
-                    </button>
+                    </a>
                 </div>
             </div>
         </div>
@@ -555,11 +555,11 @@
                             </div>
                         </div>
                         <div class="pt-2">
-                            <button id="adv-cta-btn" type="button" onclick="openRfqModal('Cyclopentane 95% or CP/IP (80:20)')"
+                            <a id="adv-cta-btn" href="#rfq" onclick="selectDirectProduct('Cyclopentane 95% or CP/IP (80:20)')"
                                     data-i18n="adv_btn"
-                                    class="w-full sm:w-auto bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold px-5 py-3 rounded-xl transition-colors cursor-pointer">
+                                    class="inline-block text-center w-full sm:w-auto bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold px-5 py-3 rounded-xl transition-colors cursor-pointer">
                                 Request Quote for Recommended Grade
-                            </button>
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -714,9 +714,9 @@
                         Operating precision fractionation columns, dedicated C5 storage spheres, and automated ISO tank / UN drum filling lines with direct road access to Qingdao and Shanghai export ports.
                     </p>
                     <div class="pt-1">
-                        <button onclick="openRfqModal('Plant Visit & Bulk Supply Inquiry (Dongying, Shandong)')" data-i18n="fac_btn" class="w-full sm:w-auto bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-xl transition-colors cursor-pointer">
+                        <a href="#rfq" onclick="selectDirectProduct('Plant Visit & Bulk Supply Inquiry (Dongying, Shandong)')" data-i18n="fac_btn" class="inline-block text-center w-full sm:w-auto bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold px-6 py-3 rounded-xl transition-colors cursor-pointer">
                             Schedule Audit or Request Factory Quote
-                        </button>
+                        </a>
                     </div>
                 </div>
 
@@ -747,106 +747,130 @@
         </div>
     </section>
 
-    <!-- Direct Bulk RFQ Section -->
+    <!-- Zero-Leakage Direct Factory Export Desk (No Web Forms) -->
     <section id="rfq" class="py-16 lg:py-20 bg-slate-100 border-t border-slate-200">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-white rounded-3xl border border-slate-200 shadow-lg p-6 sm:p-10">
-                <div class="text-center max-w-2xl mx-auto mb-8 space-y-2">
-                    <span data-i18n="rfq_tag" class="inline-block text-xs font-bold uppercase tracking-widest text-brand-green">Direct Factory Export Desk</span>
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl border border-slate-200 shadow-lg p-6 sm:p-10 space-y-8">
+                <div class="text-center max-w-2xl mx-auto space-y-2">
+                    <span data-i18n="rfq_tag" class="inline-block text-xs font-bold uppercase tracking-widest text-brand-green">Direct Factory Export Desk • Zero-Delay Response</span>
                     <h2 data-i18n="rfq_title" class="text-2xl sm:text-3xl font-extrabold text-brand-navy">
-                        Request FOB / CIF Quotation &amp; Technical COA
+                        Direct FOB / CIF Quotation &amp; Technical COA Desk
                     </h2>
                     <p data-i18n="rfq_sub" class="text-sm text-slate-600">
-                        Receive a formal commercial offer, batch Certificate of Analysis (COA), and SDS within 12 business hours from our Dongying export team.
+                        Select your target grade and packaging below to launch a pre-filled corporate email or instant WhatsApp message directly to our Dongying export team—no web form delays or gateway filters.
                     </p>
                 </div>
 
-                <form id="main-rfq-form" onsubmit="handleRfqSubmit(event, 'main')" class="space-y-4">
-                    <input type="hidden" name="access_key" value="d42cfe85-9634-4f0a-acc9-fad0e810d05f">
-                    <input type="hidden" name="from_site" value="Pentanes.com">
-                    <input type="checkbox" name="botcheck" class="hidden" style="display:none;">
-                    <div class="grid sm:grid-cols-2 gap-4">
-                        <div>
-                            <label data-i18n="lbl_product" class="block text-xs font-bold text-slate-700 mb-1">Product / Blend Grade *</label>
-                            <select name="product" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy">
-                                <option value="Cyclopentane (CP >= 95% / 99%)">Cyclopentane (CP &ge; 95% / 99%)</option>
-                                <option value="Isopentane (IP >= 95% / 99% / 99.5%)">Isopentane (IP &ge; 95% / 99% / 99.5%)</option>
-                                <option value="n-Pentane (NP >= 95% / 99%)">n-Pentane (NP &ge; 95% / 99%)</option>
-                                <option value="Custom CP/IP Blend (e.g. 80:20 / 70:30)">Custom CP/IP Blend (e.g. 80:20 / 70:30)</option>
-                                <option value="Custom CP/NP or NP/IP Blend">Custom CP/NP or NP/IP Blend</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label data-i18n="lbl_pkg" class="block text-xs font-bold text-slate-700 mb-1">Packaging &amp; Volume *</label>
-                            <select name="packaging" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy">
-                                <option value="UN T11 ISO Tank (14.5 - 18.5 MT)">UN T11 ISO Tank (14.5 – 18.5 MT)</option>
-                                <option value="20'FCL UN Drums (80 Drums / 10 - 12 MT)">20'FCL UN Drums (80 Drums / 10 – 12 MT)</option>
-                                <option value="40'FCL UN Drums (160 Drums / 20 - 24 MT)">40'FCL UN Drums (160 Drums / 20 – 24 MT)</option>
-                                <option value="Annual Contract / Multi-Tank Supply">Annual Contract / Multi-Tank Supply</option>
-                            </select>
-                        </div>
-                    </div>
-
-                    <div class="grid sm:grid-cols-2 gap-4">
-                        <div>
-                            <label data-i18n="lbl_name" class="block text-xs font-bold text-slate-700 mb-1">Contact Name &amp; Title *</label>
-                            <input type="text" name="name" required placeholder="e.g. Carlos Mendez, Procurement Manager"
-                                   class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-navy">
-                        </div>
-                        <div>
-                            <label data-i18n="lbl_company" class="block text-xs font-bold text-slate-700 mb-1">Company Name *</label>
-                            <input type="text" name="company" required placeholder="e.g. ThermoFoam Insulation S.A."
-                                   class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-navy">
-                        </div>
-                    </div>
-
-                    <div class="grid sm:grid-cols-2 gap-4">
-                        <div>
-                            <label data-i18n="lbl_email" class="block text-xs font-bold text-slate-700 mb-1">Corporate Email *</label>
-                            <input type="email" name="email" required dir="ltr" placeholder="name@company.com"
-                                   class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-navy">
-                        </div>
-                        <div>
-                            <label data-i18n="lbl_port" class="block text-xs font-bold text-slate-700 mb-1">Destination Port / Incoterm *</label>
-                            <input type="text" name="destination" required placeholder="e.g. CIF Rotterdam / CIF Santos / FOB Qingdao"
-                                   class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-navy">
-                        </div>
-                    </div>
-
+                <!-- Quick Grade & Packaging Configurator -->
+                <div class="grid sm:grid-cols-2 gap-4 bg-slate-50 p-4 sm:p-5 rounded-2xl border border-slate-200">
                     <div>
-                        <label data-i18n="lbl_notes" class="block text-xs font-bold text-slate-700 mb-1">Purity / Moisture / Blend Ratio Requirements</label>
-                        <textarea name="notes" rows="3" placeholder="Specify target purity (95%/99%), moisture limit, REACH requirement, or target shipment month..."
-                                  class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-brand-navy"></textarea>
+                        <label for="direct-product" data-i18n="lbl_product" class="block text-xs font-bold text-slate-700 mb-1.5">1. Select Product / Blend Grade</label>
+                        <select id="direct-product" onchange="updateDirectLinks()" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-semibold text-slate-800 bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy cursor-pointer">
+                            <option value="Cyclopentane (CP >= 95% / 99%)">Cyclopentane (CP &ge; 95% / 99%)</option>
+                            <option value="Isopentane (IP >= 95% / 99% / 99.5%)">Isopentane (IP &ge; 95% / 99% / 99.5%)</option>
+                            <option value="n-Pentane (NP >= 95% / 99%)">n-Pentane (NP &ge; 95% / 99%)</option>
+                            <option value="Custom CP/IP Blend (e.g. 80:20 / 70:30)">Custom CP/IP Blend (e.g. 80:20 / 70:30)</option>
+                            <option value="Custom CP/NP or NP/IP Blend">Custom CP/NP or NP/IP Blend</option>
+                            <option value="General Bulk Pentane Inquiry">General Bulk Pentane / Annual Contract</option>
+                        </select>
                     </div>
+                    <div>
+                        <label for="direct-packaging" data-i18n="lbl_pkg" class="block text-xs font-bold text-slate-700 mb-1.5">2. Select Packaging &amp; Volume</label>
+                        <select id="direct-packaging" onchange="updateDirectLinks()" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm font-semibold text-slate-800 bg-white focus:outline-none focus:ring-2 focus:ring-brand-navy cursor-pointer">
+                            <option value="UN T11 ISO Tank (14.5 - 18.5 MT)">UN T11 ISO Tank (14.5 – 18.5 MT)</option>
+                            <option value="20'FCL UN Drums (80 Drums / 10 - 12 MT)">20'FCL UN Drums (80 Drums / 10 – 12 MT)</option>
+                            <option value="40'FCL UN Drums (160 Drums / 20 - 24 MT)">40'FCL UN Drums (160 Drums / 20 – 24 MT)</option>
+                            <option value="Annual Contract / Multi-Tank Supply">Annual Contract / Multi-Tank Supply</option>
+                        </select>
+                    </div>
+                </div>
 
-                    <button type="submit" id="main-submit-btn" data-i18n="btn_submit_rfq"
-                            class="w-full bg-brand-navy hover:bg-brand-navyDark text-white font-extrabold text-sm sm:text-base py-3.5 rounded-xl shadow-md transition-all cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed">
-                        Submit Direct Factory Inquiry
-                    </button>
-                </form>
-
-                <!-- Inline Confirmation Message Box -->
-                <div id="main-rfq-success" class="hidden mt-6 p-5 rounded-2xl bg-brand-greenLight border border-brand-green text-brand-navyDark space-y-2.5 break-words">
-                    <div class="font-extrabold text-base" id="main-rfq-status-title">Your Inquiry has been sent.</div>
-                    <div class="text-xs sm:text-sm space-y-1.5 break-words leading-relaxed" id="main-rfq-status-desc">
-                        <p>We appreciate you contacting us about our products and services. One of our team will get back to you shortly.</p>
-                        <div class="pt-1 font-semibold space-y-0.5">
-                            <div class="text-brand-navy font-extrabold">7x24 Customer Support</div>
-                            <div>WhatsApp: <a href="https://wa.me/8617810300898" target="_blank" rel="noopener noreferrer" dir="ltr" class="underline hover:text-brand-navy">+86 178 1030 0898</a></div>
-                            <div>Email: <a href="mailto:info@junyuanpetroleumgroup.com" dir="ltr" class="underline hover:text-brand-navy break-all">info@junyuanpetroleumgroup.com</a></div>
-                            <div>Web: <a href="https://www.junyuanpetroleumgroup.com" target="_blank" rel="noopener noreferrer" dir="ltr" class="underline hover:text-brand-navy">Junyuanpetroleumgroup.com</a></div>
+                <!-- 3 Direct Action Channels -->
+                <div class="grid md:grid-cols-3 gap-5">
+                    <!-- Channel 1: Direct Corporate Email -->
+                    <div class="rounded-2xl border border-brand-navy/20 bg-brand-navy/[0.02] p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <div class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-brand-navy">
+                                <span class="w-2 h-2 rounded-full bg-brand-navy"></span>
+                                <span data-i18n="ch_email_tag">Official Export Email</span>
+                            </div>
+                            <h3 data-i18n="ch_email_title" class="text-lg font-extrabold text-brand-navy">Send Pre-Filled Email</h3>
+                            <p data-i18n="ch_email_desc" class="text-xs text-slate-600 leading-relaxed">
+                                Opens your email client with product specs pre-filled for formal FOB/CIF pricing, COA, and SDS.
+                            </p>
+                            <div dir="ltr" class="pt-1 text-xs font-bold text-brand-navy break-all select-all">
+                                info@junyuanpetroleumgroup.com
+                            </div>
                         </div>
-                        <p class="pt-1">You may also copy your inquiry summary below for your records.</p>
+                        <div class="space-y-2 pt-1">
+                            <a id="direct-mailto-btn"
+                               href="mailto:info@junyuanpetroleumgroup.com?subject=%5BPentanes.com%5D%20Bulk%20Quote%20%26%20COA%20Request"
+                               data-i18n="ch_email_btn"
+                               class="block text-center w-full bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold py-3 px-4 rounded-xl shadow-sm transition-colors">
+                                Open Email App &amp; Send
+                            </a>
+                            <button type="button" onclick="copyEmailAddress()" id="copy-email-btn"
+                                    data-i18n="ch_copy_btn"
+                                    class="w-full bg-white hover:bg-slate-100 border border-slate-300 text-slate-800 text-xs font-bold py-2.5 px-4 rounded-xl transition-colors cursor-pointer">
+                                Copy Email Address
+                            </button>
+                        </div>
                     </div>
-                    <div class="flex flex-wrap gap-2 pt-2">
-                        <a id="main-mailto-link" href="mailto:info@junyuanpetroleumgroup.com"
-                           class="bg-brand-navy text-white text-xs font-bold px-4 py-2 rounded-lg">
-                            Send via Email App
-                        </a>
-                        <button type="button" onclick="copyRfqText('main')"
-                                class="bg-white border border-brand-navy text-brand-navy text-xs font-bold px-4 py-2 rounded-lg cursor-pointer">
-                            Copy Inquiry Details
-                        </button>
+
+                    <!-- Channel 2: 7x24 WhatsApp Direct -->
+                    <div class="rounded-2xl border border-brand-green/40 bg-brand-greenLight/50 p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <div class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-brand-greenDark">
+                                <span class="w-2 h-2 rounded-full bg-[#25D366] animate-pulse"></span>
+                                <span data-i18n="ch_wa_tag">7x24 Live Export Desk</span>
+                            </div>
+                            <h3 data-i18n="ch_wa_title" class="text-lg font-extrabold text-brand-navy">Instant WhatsApp Chat</h3>
+                            <p data-i18n="ch_wa_desc" class="text-xs text-slate-600 leading-relaxed">
+                                Message our senior C5 export specialist directly for real-time spot prices, ISO tank availability, and vessel schedules.
+                            </p>
+                            <div dir="ltr" class="pt-1 text-sm font-extrabold text-slate-900 select-all">
+                                +86 178 1030 0898
+                            </div>
+                        </div>
+                        <div class="space-y-2 pt-1">
+                            <a id="direct-wa-btn"
+                               href="https://wa.me/8617810300898"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               data-i18n="ch_wa_btn"
+                               class="block text-center w-full bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs sm:text-sm font-extrabold py-3 px-4 rounded-xl shadow-sm transition-colors">
+                                Chat on WhatsApp Now
+                            </a>
+                            <a href="tel:+8617810300898" dir="ltr"
+                               class="block text-center w-full bg-white hover:bg-slate-100 border border-slate-300 text-slate-800 text-xs font-bold py-2.5 px-4 rounded-xl transition-colors">
+                                Call +86 178 1030 0898
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Channel 3: Copy Ready-to-Send RFQ Template -->
+                    <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <div class="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-slate-600">
+                                <span class="w-2 h-2 rounded-full bg-slate-500"></span>
+                                <span data-i18n="ch_tpl_tag">Webmail / WeChat / Teams</span>
+                            </div>
+                            <h3 data-i18n="ch_tpl_title" class="text-lg font-extrabold text-brand-navy">Copy RFQ Template</h3>
+                            <p data-i18n="ch_tpl_desc" class="text-xs text-slate-600 leading-relaxed">
+                                Using browser webmail? Copy the structured inquiry template below and paste it into any email or messenger.
+                            </p>
+                            <pre id="direct-rfq-preview" dir="ltr" class="text-[11px] leading-snug bg-white border border-slate-200 rounded-xl p-2.5 text-slate-700 font-mono whitespace-pre-wrap break-words">Product: Cyclopentane (CP >= 95% / 99%)
+Packaging: UN T11 ISO Tank (14.5 - 18.5 MT)
+Destination Port / Incoterm:
+Target Purity / Quantity:</pre>
+                        </div>
+                        <div class="pt-1">
+                            <button type="button" onclick="copyDirectTemplate()" id="copy-tpl-btn"
+                                    data-i18n="ch_tpl_btn"
+                                    class="w-full bg-brand-navy hover:bg-brand-navyDark text-white text-xs sm:text-sm font-bold py-3 px-4 rounded-xl transition-colors cursor-pointer">
+                                Copy Inquiry Template
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -943,86 +967,6 @@
         </a>
     </div>
 
-    <!-- Modal RFQ Dialog -->
-    <div id="rfq-modal" class="fixed inset-0 z-50 hidden bg-slate-900/70 backdrop-blur-sm items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative max-h-[92vh] overflow-y-auto">
-            <button onclick="closeRfqModal()" aria-label="Close modal"
-                    class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold flex items-center justify-center cursor-pointer">
-                &times;
-            </button>
-            <div class="space-y-1 mb-5">
-                <span class="text-xs font-bold uppercase tracking-wider text-brand-green">Junyuan Petroleum Group</span>
-                <h3 data-i18n="modal_title" class="text-xl font-extrabold text-brand-navy">Direct Factory Quote &amp; COA Request</h3>
-                <p id="modal-selected-grade" class="text-xs font-semibold text-slate-500"></p>
-            </div>
-
-            <form id="modal-rfq-form" onsubmit="handleRfqSubmit(event, 'modal')" class="space-y-3.5">
-                <input type="hidden" name="access_key" value="d42cfe85-9634-4f0a-acc9-fad0e810d05f">
-                <input type="hidden" name="from_site" value="Pentanes.com">
-                <input type="checkbox" name="botcheck" class="hidden" style="display:none;">
-                <input type="hidden" id="modal-product-input" name="product" value="Cyclopentane">
-                <div>
-                    <label data-i18n="lbl_pkg" class="block text-xs font-bold text-slate-700 mb-1">Packaging &amp; Volume *</label>
-                    <select name="packaging" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white">
-                        <option value="UN T11 ISO Tank (14.5 - 18.5 MT)">UN T11 ISO Tank (14.5 – 18.5 MT)</option>
-                        <option value="20'FCL UN Drums (80 Drums)">20'FCL UN Drums (80 Drums)</option>
-                        <option value="40'FCL UN Drums (160 Drums)">40'FCL UN Drums (160 Drums)</option>
-                    </select>
-                </div>
-                <div>
-                    <label data-i18n="lbl_name" class="block text-xs font-bold text-slate-700 mb-1">Your Name *</label>
-                    <input type="text" name="name" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm">
-                </div>
-                <div>
-                    <label data-i18n="lbl_company" class="block text-xs font-bold text-slate-700 mb-1">Company *</label>
-                    <input type="text" name="company" required class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm">
-                </div>
-                <div class="grid sm:grid-cols-2 gap-3">
-                    <div>
-                        <label data-i18n="lbl_email" class="block text-xs font-bold text-slate-700 mb-1">Email *</label>
-                        <input type="email" name="email" required dir="ltr" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm">
-                    </div>
-                    <div>
-                        <label data-i18n="lbl_port" class="block text-xs font-bold text-slate-700 mb-1">Port / Incoterm *</label>
-                        <input type="text" name="destination" required placeholder="CIF / FOB Port" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm">
-                    </div>
-                </div>
-                <div>
-                    <label data-i18n="lbl_notes" class="block text-xs font-bold text-slate-700 mb-1">Notes / Purity Target</label>
-                    <textarea name="notes" rows="2" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm"></textarea>
-                </div>
-                <button type="submit" id="modal-submit-btn" data-i18n="btn_submit_rfq"
-                        class="w-full bg-brand-navy hover:bg-brand-navyDark text-white font-bold text-sm py-3 rounded-xl cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed">
-                    Submit Direct Factory Inquiry
-                </button>
-            </form>
-
-            <div id="modal-rfq-success" class="hidden mt-4 p-4 rounded-2xl bg-brand-greenLight border border-brand-green text-brand-navyDark space-y-2 break-words">
-                <div class="font-extrabold text-sm" id="modal-rfq-status-title">Your Inquiry has been sent.</div>
-                <div class="text-xs space-y-1.5 break-words leading-relaxed" id="modal-rfq-status-desc">
-                    <p>We appreciate you contacting us about our products and services. One of our team will get back to you shortly.</p>
-                    <div class="pt-1 font-semibold space-y-0.5">
-                        <div class="text-brand-navy font-extrabold">7x24 Customer Support</div>
-                        <div>WhatsApp: <a href="https://wa.me/8617810300898" target="_blank" rel="noopener noreferrer" dir="ltr" class="underline hover:text-brand-navy">+86 178 1030 0898</a></div>
-                        <div>Email: <a href="mailto:info@junyuanpetroleumgroup.com" dir="ltr" class="underline hover:text-brand-navy break-all">info@junyuanpetroleumgroup.com</a></div>
-                        <div>Web: <a href="https://www.junyuanpetroleumgroup.com" target="_blank" rel="noopener noreferrer" dir="ltr" class="underline hover:text-brand-navy">Junyuanpetroleumgroup.com</a></div>
-                    </div>
-                    <p class="pt-1">You may also copy your inquiry summary below for your records.</p>
-                </div>
-                <div class="flex flex-wrap gap-2 pt-1">
-                    <a id="modal-mailto-link" href="mailto:info@junyuanpetroleumgroup.com"
-                       class="bg-brand-navy text-white text-xs font-bold px-3.5 py-2 rounded-lg">
-                        Send via Email App
-                    </a>
-                    <button type="button" onclick="copyRfqText('modal')"
-                            class="bg-white border border-brand-navy text-brand-navy text-xs font-bold px-3.5 py-2 rounded-lg cursor-pointer">
-                        Copy Inquiry Details
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-
     <script>
         document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -1086,126 +1030,11 @@
             if (m1El) m1El.textContent = item.m1;
             if (m2El) m2El.textContent = item.m2;
             if (m3El) m3El.textContent = item.m3;
-            if (ctaBtn) ctaBtn.setAttribute('onclick', `openRfqModal('${item.grade}')`);
+            if (ctaBtn) ctaBtn.setAttribute('onclick', `selectDirectProduct('${item.grade}')`);
         }
 
-        // Modal Controls
-        function openRfqModal(gradeLabel) {
-            const modal = document.getElementById('rfq-modal');
-            document.getElementById('modal-selected-grade').textContent = gradeLabel;
-            document.getElementById('modal-product-input').value = gradeLabel;
-            document.getElementById('modal-rfq-success').classList.add('hidden');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-
-        function closeRfqModal() {
-            const modal = document.getElementById('rfq-modal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        function toggleMobileMenu() {
-            const nav = document.getElementById('mobile-nav');
-            if (nav) nav.classList.toggle('hidden');
-        }
-
-        document.getElementById('rfq-modal').addEventListener('click', function (e) {
-            if (e.target === this) closeRfqModal();
-        });
-
-        document.addEventListener('keydown', function (e) {
-            if (e.key === 'Escape') closeRfqModal();
-        });
-
-        // RFQ Submission via Web3Forms (Key: d42cfe85-9634-4f0a-acc9-fad0e810d05f) + Backup
-        const lastFormattedRfq = { main: '', modal: '' };
-
-        async function handleRfqSubmit(e, source) {
-            e.preventDefault();
-            const form = e.target;
-            const submitBtn = document.getElementById(`${source}-submit-btn`);
-            const statusBox = document.getElementById(`${source}-rfq-success`);
-            const statusTitle = document.getElementById(`${source}-rfq-status-title`);
-            const statusDesc = document.getElementById(`${source}-rfq-status-desc`);
-
-            const fd = new FormData(form);
-            const productVal = fd.get('product') || 'Pentanes Inquiry';
-            const summary = [
-                `RFQ — Pentanes.com (Junyuan Petroleum Group)`,
-                `Product / Grade: ${productVal}`,
-                `Packaging / Volume: ${fd.get('packaging')}`,
-                `Contact: ${fd.get('name')}`,
-                `Company: ${fd.get('company')}`,
-                `Email: ${fd.get('email')}`,
-                `Destination / Incoterm: ${fd.get('destination')}`,
-                `Notes: ${fd.get('notes') || 'Standard COA / SDS requested'}`
-            ].join('\n');
-
-            lastFormattedRfq[source] = summary;
-
-            const mailtoHref = `mailto:info@junyuanpetroleumgroup.com?subject=${encodeURIComponent('[Pentanes.com] Bulk Pentane Inquiry: ' + productVal)}&body=${encodeURIComponent(summary)}`;
-            document.getElementById(`${source}-mailto-link`).setAttribute('href', mailtoHref);
-
-            const originalBtnText = submitBtn.textContent;
-            submitBtn.disabled = true;
-            submitBtn.textContent = 'Sending...';
-
-            const payload = Object.fromEntries(fd.entries());
-            payload.subject = `[Pentanes.com] RFQ: ${productVal} — ${fd.get('company')}`;
-            payload.from_name = 'Pentanes.com Export Portal';
-            payload.replyto = fd.get('email');
-
-            try {
-                const response = await fetch('https://api.web3forms.com/submit', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                        'Accept': 'application/json'
-                    },
-                    body: JSON.stringify(payload)
-                });
-
-                const rawText = await response.text();
-                let result = null;
-                try {
-                    result = JSON.parse(rawText);
-                } catch (parseErr) {
-                    throw new Error('Invalid JSON response from form gateway');
-                }
-
-                if (response.ok && result && result.success) {
-                    statusBox.classList.remove('hidden', 'bg-amber-50', 'border-amber-400');
-                    statusBox.classList.add('bg-brand-greenLight', 'border-brand-green');
-                    statusTitle.textContent = 'Your Inquiry has been sent.';
-                    statusDesc.innerHTML = `
-                        <p>We appreciate you contacting us about our products and services. One of our team will get back to you shortly.</p>
-                        <div class="pt-1 font-semibold space-y-0.5">
-                            <div class="text-brand-navy font-extrabold">7x24 Customer Support</div>
-                            <div>WhatsApp: <a href="https://wa.me/8617810300898" target="_blank" rel="noopener noreferrer" dir="ltr" class="underline hover:text-brand-navy">+86 178 1030 0898</a></div>
-                            <div>Email: <a href="mailto:info@junyuanpetroleumgroup.com" dir="ltr" class="underline hover:text-brand-navy break-all">info@junyuanpetroleumgroup.com</a></div>
-                            <div>Web: <a href="https://www.junyuanpetroleumgroup.com" target="_blank" rel="noopener noreferrer" dir="ltr" class="underline hover:text-brand-navy">Junyuanpetroleumgroup.com</a></div>
-                        </div>
-                        <p class="pt-1">You may also copy your inquiry summary below for your records.</p>
-                    `;
-                    form.reset();
-                } else {
-                    throw new Error((result && result.message) || 'Submission failed');
-                }
-            } catch (err) {
-                statusBox.classList.remove('hidden', 'bg-brand-greenLight', 'border-brand-green');
-                statusBox.classList.add('bg-amber-50', 'border-amber-400');
-                statusTitle.textContent = 'Direct Gateway Busy — Backup Ready';
-                statusDesc.textContent = 'Please click "Send via Email App" or "Copy Inquiry Details" below to send your RFQ directly to info@junyuanpetroleumgroup.com.';
-            } finally {
-                submitBtn.disabled = false;
-                submitBtn.textContent = originalBtnText;
-            }
-        }
-
-        function copyRfqText(source) {
-            const text = lastFormattedRfq[source];
-            if (!text) return;
+        // Direct Export Desk Controls (No Web Forms)
+        function copyToClipboardFallback(text) {
             const ta = document.createElement('textarea');
             ta.value = text;
             ta.style.position = 'fixed';
@@ -1218,6 +1047,97 @@
             document.body.removeChild(ta);
         }
 
+        function updateDirectLinks() {
+            const prodEl = document.getElementById('direct-product');
+            const pkgEl = document.getElementById('direct-packaging');
+            const product = prodEl ? prodEl.value : 'Cyclopentane (CP >= 95% / 99%)';
+            const packaging = pkgEl ? pkgEl.value : 'UN T11 ISO Tank (14.5 - 18.5 MT)';
+
+            const templateText = [
+                `Product: ${product}`,
+                `Packaging: ${packaging}`,
+                `Destination Port / Incoterm:`,
+                `Target Purity / Quantity:`
+            ].join('\n');
+
+            const previewEl = document.getElementById('direct-rfq-preview');
+            if (previewEl) previewEl.textContent = templateText;
+
+            const mailBody = [
+                `Hello Junyuan Petroleum Group Export Team,`,
+                ``,
+                `Please send your FOB / CIF quotation, batch COA, and SDS for:`,
+                templateText,
+                ``,
+                `Company Name:`,
+                `Contact Person & Phone / WhatsApp:`
+            ].join('\n');
+
+            const mailtoBtn = document.getElementById('direct-mailto-btn');
+            if (mailtoBtn) {
+                mailtoBtn.setAttribute(
+                    'href',
+                    `mailto:info@junyuanpetroleumgroup.com?subject=${encodeURIComponent('[Pentanes.com] Bulk Inquiry: ' + product)}&body=${encodeURIComponent(mailBody)}`
+                );
+            }
+
+            const waText = `Hello Junyuan Petroleum Group, I would like a bulk quote & COA for:\n${templateText}`;
+            const waBtn = document.getElementById('direct-wa-btn');
+            if (waBtn) {
+                waBtn.setAttribute('href', `https://wa.me/8617810300898?text=${encodeURIComponent(waText)}`);
+            }
+        }
+
+        function selectDirectProduct(gradeLabel) {
+            const prodEl = document.getElementById('direct-product');
+            if (prodEl) {
+                let matched = false;
+                for (let i = 0; i < prodEl.options.length; i++) {
+                    if (prodEl.options[i].value === gradeLabel) {
+                        prodEl.selectedIndex = i;
+                        matched = true;
+                        break;
+                    }
+                }
+                if (!matched) {
+                    const opt = document.createElement('option');
+                    opt.value = gradeLabel;
+                    opt.textContent = gradeLabel;
+                    prodEl.insertBefore(opt, prodEl.firstChild);
+                    prodEl.selectedIndex = 0;
+                }
+            }
+            updateDirectLinks();
+        }
+
+        function copyEmailAddress() {
+            copyToClipboardFallback('info@junyuanpetroleumgroup.com');
+            const btn = document.getElementById('copy-email-btn');
+            if (btn) {
+                const orig = btn.textContent;
+                btn.textContent = 'Copied: info@junyuanpetroleumgroup.com';
+                setTimeout(() => { btn.textContent = orig; }, 2200);
+            }
+        }
+
+        function copyDirectTemplate() {
+            const previewEl = document.getElementById('direct-rfq-preview');
+            if (previewEl) copyToClipboardFallback(previewEl.textContent);
+            const btn = document.getElementById('copy-tpl-btn');
+            if (btn) {
+                const orig = btn.textContent;
+                btn.textContent = 'Inquiry Template Copied!';
+                setTimeout(() => { btn.textContent = orig; }, 2200);
+            }
+        }
+
+        function toggleMobileMenu() {
+            const nav = document.getElementById('mobile-nav');
+            if (nav) nav.classList.toggle('hidden');
+        }
+
+        updateDirectLinks();
+
         // 6-Language Localization Dictionary (EN, ES, AR, RU, TR, PT)
         const translations = {
             en: {
@@ -1229,7 +1149,7 @@
                 nav_benchmark: 'GWP & Cost',
                 nav_logistics: 'UN Packaging',
                 nav_facility: 'Refinery & Location',
-                nav_cta: 'Request Bulk Quote',
+                nav_cta: 'Direct Export Desk',
                 hero_badge: 'Zero-ODP & Ultra-Low GWP Hydrocarbon Blowing Agents',
                 hero_title: 'High-Purity Cyclopentane, Isopentane & n-Pentane Direct from Refinery',
                 hero_subtitle: 'Engineered for rigid PU/PIR insulation foam, EPS expandables, LNG precooling refrigerants, and petrochemical polymerization. Supplied globally in UN T11 ISO Tanks and 200L UN-certified steel drums.',
@@ -1316,19 +1236,24 @@
                 fac_ports_lbl: 'Export Gateways',
                 fac_btn: 'Schedule Audit or Request Factory Quote',
                 fac_img_caption: 'Fractionation towers, sphere & atmospheric storage tanks, and green chemical production base in Dongying, Shandong.',
-                rfq_tag: 'Direct Factory Export Desk',
-                rfq_title: 'Request FOB / CIF Quotation & Technical COA',
-                rfq_sub: 'Receive a formal commercial offer, batch Certificate of Analysis (COA), and SDS within 12 business hours from our Dongying export team.',
-                lbl_product: 'Product / Blend Grade *',
-                lbl_pkg: 'Packaging & Volume *',
-                lbl_name: 'Contact Name & Title *',
-                lbl_company: 'Company Name *',
-                lbl_email: 'Corporate Email *',
-                lbl_port: 'Destination Port / Incoterm *',
-                lbl_notes: 'Purity / Moisture / Blend Ratio Requirements',
-                btn_submit_rfq: 'Submit Direct Factory Inquiry',
-                rfq_ok_title: 'Inquiry Sent to Junyuan Export Desk',
-                rfq_ok_desc: 'Your bulk inquiry has been transmitted directly to our Dongying export team (info@junyuanpetroleumgroup.com). You may also copy your inquiry summary below for your records.',
+                rfq_tag: 'Direct Factory Export Desk • Zero-Delay Response',
+                rfq_title: 'Direct FOB / CIF Quotation & Technical COA Desk',
+                rfq_sub: 'Select your target grade and packaging below to launch a pre-filled corporate email or instant WhatsApp message directly to our Dongying export team—no web form delays or gateway filters.',
+                lbl_product: '1. Select Product / Blend Grade',
+                lbl_pkg: '2. Select Packaging & Volume',
+                ch_email_tag: 'Official Export Email',
+                ch_email_title: 'Send Pre-Filled Email',
+                ch_email_desc: 'Opens your email client with product specs pre-filled for formal FOB/CIF pricing, COA, and SDS.',
+                ch_email_btn: 'Open Email App & Send',
+                ch_copy_btn: 'Copy Email Address',
+                ch_wa_tag: '7x24 Live Export Desk',
+                ch_wa_title: 'Instant WhatsApp Chat',
+                ch_wa_desc: 'Message our senior C5 export specialist directly for real-time spot prices, ISO tank availability, and vessel schedules.',
+                ch_wa_btn: 'Chat on WhatsApp Now',
+                ch_tpl_tag: 'Webmail / WeChat / Teams',
+                ch_tpl_title: 'Copy RFQ Template',
+                ch_tpl_desc: 'Using browser webmail? Copy the structured inquiry template below and paste it into any email or messenger.',
+                ch_tpl_btn: 'Copy Inquiry Template',
                 footer_desc: 'Dedicated global export portal of Junyuan Petroleum Group for high-purity Cyclopentane, Isopentane, n-Pentane, and custom C5 hydrocarbon blowing agent blends.',
                 footer_col2: 'Pentane Grades',
                 footer_col3: 'Applications',
@@ -1341,8 +1266,7 @@
                 footer_addr: 'Factory Address: No. 117, Guangqing Rd., Guangrao, Dongying, Shandong 257345 China',
                 footer_ports: 'Loading Ports: Qingdao / Shanghai, China',
                 footer_pkg: 'Packaging: UN T11 ISO Tank / 200L UN Drum (125 / 130 / 150 kg)',
-                footer_dg: 'DG Class 3 Flammable Liquids • Professional Industrial B2B Export Only',
-                modal_title: 'Direct Factory Quote & COA Request'
+                footer_dg: 'DG Class 3 Flammable Liquids • Professional Industrial B2B Export Only'
             },
             es: {
                 top_bar_left: 'Junyuan Petroleum Group • Fabricante Directo de Alcanos C5 (800,000 TM/Año)',
@@ -1440,19 +1364,24 @@
                 fac_ports_lbl: 'Puertos de Exportación',
                 fac_btn: 'Solicitar Auditoría o Cotización de Fábrica',
                 fac_img_caption: 'Torres de fraccionamiento, tanques esféricos y atmosféricos, y base química verde en Dongying, Shandong.',
-                rfq_tag: 'Mesa Directa de Exportación de Fábrica',
-                rfq_title: 'Solicitar Cotización FOB / CIF y COA Técnico',
-                rfq_sub: 'Reciba oferta comercial formal, Certificado de Análisis (COA) y hoja SDS en menos de 12 horas hábiles.',
-                lbl_product: 'Producto / Grado de Mezcla *',
-                lbl_pkg: 'Embalaje y Volumen *',
-                lbl_name: 'Nombre y Cargo *',
-                lbl_company: 'Empresa *',
-                lbl_email: 'Correo Corporativo *',
-                lbl_port: 'Puerto Destino / Incoterm *',
-                lbl_notes: 'Requisitos de Pureza / Humedad / Proporción',
-                btn_submit_rfq: 'Enviar Consulta Directa a Fábrica',
-                rfq_ok_title: 'Consulta Enviada al Equipo de Exportación Junyuan',
-                rfq_ok_desc: 'Su solicitud ha sido enviada directamente a nuestro equipo en Dongying (info@junyuanpetroleumgroup.com). También puede copiar el resumen abajo para su archivo.',
+                rfq_tag: 'Mesa Directa de Exportación • Respuesta Sin Demoras',
+                rfq_title: 'Canal Directo de Cotización FOB / CIF y COA Técnico',
+                rfq_sub: 'Seleccione el grado y embalaje para abrir un correo corporativo prellenado o chat directo por WhatsApp con nuestro equipo en Dongying.',
+                lbl_product: '1. Seleccione Producto / Grado de Mezcla',
+                lbl_pkg: '2. Seleccione Embalaje y Volumen',
+                ch_email_tag: 'Correo Oficial de Exportación',
+                ch_email_title: 'Enviar Correo Prellenado',
+                ch_email_desc: 'Abre su cliente de correo con las especificaciones listas para recibir precios FOB/CIF, COA y SDS.',
+                ch_email_btn: 'Abrir Correo y Enviar',
+                ch_copy_btn: 'Copiar Dirección de Correo',
+                ch_wa_tag: 'Atención Directa 7x24',
+                ch_wa_title: 'Chat Directo por WhatsApp',
+                ch_wa_desc: 'Escriba directamente a nuestro especialista de exportación C5 para precios spot y disponibilidad de ISO Tanks.',
+                ch_wa_btn: 'Chatear por WhatsApp Ahora',
+                ch_tpl_tag: 'Webmail / WeChat / Teams',
+                ch_tpl_title: 'Copiar Plantilla de Consulta',
+                ch_tpl_desc: '¿Usa correo web? Copie la plantilla estructurada y péguela en cualquier correo o mensajería.',
+                ch_tpl_btn: 'Copiar Plantilla RFQ',
                 footer_desc: 'Portal global de exportación de Junyuan Petroleum Group para Ciclopentano, Isopentano, n-Pentano de alta pureza y mezclas C5 a medida.',
                 footer_col2: 'Grados de Pentano',
                 footer_col3: 'Aplicaciones',
@@ -1465,8 +1394,7 @@
                 footer_addr: 'Dirección de Fábrica: No. 117, Guangqing Rd., Guangrao, Dongying, Shandong 257345 China',
                 footer_ports: 'Puertos de Carga: Qingdao / Shanghai, China',
                 footer_pkg: 'Embalaje: ISO Tank UN T11 / Tambor ONU 200L (125 / 130 / 150 kg)',
-                footer_dg: 'Mercancía Peligrosa Clase 3 • Exportación Industrial B2B Exclusiva',
-                modal_title: 'Solicitud Directa de Cotización y COA'
+                footer_dg: 'Mercancía Peligrosa Clase 3 • Exportación Industrial B2B Exclusiva'
             },
             ar: {
                 top_bar_left: 'مجموعة جونيوان للبترول • مصنع مباشر لألكانات C5 بطاقة 800,000 طن سنوياً',
@@ -1564,19 +1492,24 @@
                 fac_ports_lbl: 'موانئ التصدير',
                 fac_btn: 'جدولة زيارة تدقيق أو طلب عرض سعر من المصنع',
                 fac_img_caption: 'أبراج التقطير والخزانات الكروية والأسطوانية وقاعدة الصناعات الكيميائية الخضراء في دونغيينغ، شاندونغ.',
-                rfq_tag: 'مكتب التصدير المباشر من المصنع',
-                rfq_title: 'طلب عرض سعر FOB / CIF وشهادة التحليل COA',
-                rfq_sub: 'احصل على عرض تجاري رسمي وشهادة تحليل الدفعة (COA) وصحيفة بيانات السلامة SDS خلال 12 ساعة عمل.',
-                lbl_product: 'المنتج / درجة الخلطة *',
-                lbl_pkg: 'التعبئة والكمية *',
-                lbl_name: 'الاسم والمسمى الوظيفي *',
-                lbl_company: 'اسم الشركة *',
-                lbl_email: 'البريد الإلكتروني الرسمي *',
-                lbl_port: 'ميناء الوصول / شروط التسليم *',
-                lbl_notes: 'متطلبات النقاء / الرطوبة / نسبة الخلط',
-                btn_submit_rfq: 'إرسال طلب استفسار مباشر للمصنع',
-                rfq_ok_title: 'تم إرسال طلبك بنجاح إلى مكتب تصدير جونيوان',
-                rfq_ok_desc: 'تم إرسال استفسارك مباشرة إلى فريق التصدير لدينا (info@junyuanpetroleumgroup.com). يمكنك أيضاً نسخ ملخص الطلب أدناه للاحتفاظ به.',
+                rfq_tag: 'مكتب التصدير المباشر من المصنع • استجابة فورية',
+                rfq_title: 'قناة عروض الأسعار المباشرة FOB / CIF وشهادة التحليل COA',
+                rfq_sub: 'اختر الدرجة والتعبئة أدناه لفتح رسالة بريد إلكتروني جاهزة أو محادثة واتساب فورية مباشرة مع فريق التصدير في دونغيينغ.',
+                lbl_product: '1. اختر المنتج / درجة الخلطة',
+                lbl_pkg: '2. اختر التعبئة والكمية',
+                ch_email_tag: 'البريد الرسمي للتصدير',
+                ch_email_title: 'إرسال بريد إلكتروني جاهز',
+                ch_email_desc: 'يفتح تطبيق البريد لديك مع تعبئة المواصفات مسبقاً للحصول على أسعار FOB/CIF وشهادة COA و SDS.',
+                ch_email_btn: 'فتح البريد والإرسال',
+                ch_copy_btn: 'نسخ عنوان البريد الإلكتروني',
+                ch_wa_tag: 'دعم التصدير المباشر 7x24',
+                ch_wa_title: 'محادثة واتساب فورية',
+                ch_wa_desc: 'تواصل مباشرة مع أخصائي تصدير C5 لدينا للحصول على الأسعار الفورية وتوفر صهاريج ISO.',
+                ch_wa_btn: 'تواصل عبر واتساب الآن',
+                ch_tpl_tag: 'بريد الويب / WeChat / Teams',
+                ch_tpl_title: 'نسخ نموذج الطلب',
+                ch_tpl_desc: 'هل تستخدم بريد المتصفح؟ انسخ نموذج الاستفسار أدناه والصقه في أي بريد إلكتروني أو تطبيق مراسلة.',
+                ch_tpl_btn: 'نسخ نموذج الاستفسار',
                 footer_desc: 'بوابة التصدير العالمية لمجموعة جونيوان للبترول لمنتجات السيكلوبنتان والأيزوبنتان ون-بنتان عالي النقاء وخلطات C5 المخصصة.',
                 footer_col2: 'درجات البنتان',
                 footer_col3: 'التطبيقات الصناعية',
@@ -1589,8 +1522,7 @@
                 footer_addr: 'عنوان المصنع: No. 117, Guangqing Rd., Guangrao, Dongying, Shandong 257345 China',
                 footer_ports: 'موانئ الشحن: تشينغداو / شنغهاي، الصين',
                 footer_pkg: 'التعبئة: صهاريج UN T11 ISO / براميل UN 200 لتر (125 / 130 / 150 كجم)',
-                footer_dg: 'سوائل قابلة للاشتعال الفئة 3 • تصدير صناعي B2B فقط',
-                modal_title: 'طلب عرض سعر مباشر وشهادة تحليل'
+                footer_dg: 'سوائل قابلة للاشتعال الفئة 3 • تصدير صناعي B2B فقط'
             },
             ru: {
                 top_bar_left: 'Junyuan Petroleum Group • Прямой производитель алканов C5 (800 000 т/год)',
@@ -1688,19 +1620,24 @@
                 fac_ports_lbl: 'Порты отгрузки',
                 fac_btn: 'Запросить аудит или прямую цену завода',
                 fac_img_caption: 'Ректификационные колонны, резервуарный парк и производственная база в Дунъине, провинция Шаньдун.',
-                rfq_tag: 'Прямой экспортный отдел завода',
-                rfq_title: 'Запросить расчет FOB / CIF и сертификат анализа (COA)',
-                rfq_sub: 'Получите официальное коммерческое предложение, паспорт качества (COA) и SDS в течение 12 рабочих часов.',
-                lbl_product: 'Продукт / Марка смеси *',
-                lbl_pkg: 'Тара и объем *',
-                lbl_name: 'Контактное лицо и должность *',
-                lbl_company: 'Название компании *',
-                lbl_email: 'Корпоративный Email *',
-                lbl_port: 'Порт назначения / Инкотермс *',
-                lbl_notes: 'Требования по чистоте / влаге / пропорции смеси',
-                btn_submit_rfq: 'Отправить прямой запрос на завод',
-                rfq_ok_title: 'Запрос отправлен в экспортный отдел Junyuan',
-                rfq_ok_desc: 'Ваша заявка напрямую передана нашему экспортному отделу (info@junyuanpetroleumgroup.com). Вы также можете скопировать текст заявки для архива.',
+                rfq_tag: 'Прямой экспортный отдел завода • Без задержек',
+                rfq_title: 'Прямой канал расчета FOB / CIF и паспортов качества (COA)',
+                rfq_sub: 'Выберите марку и тару ниже, чтобы сразу открыть готовое письмо или чат WhatsApp напрямую с экспортным отделом в Дунъине.',
+                lbl_product: '1. Выберите продукт / марку смеси',
+                lbl_pkg: '2. Выберите тару и объем',
+                ch_email_tag: 'Официальная экспортная почта',
+                ch_email_title: 'Отправить готовое письмо',
+                ch_email_desc: 'Откроет ваш почтовый клиент с заполненной спецификацией для получения цен FOB/CIF, COA и SDS.',
+                ch_email_btn: 'Открыть почту и отправить',
+                ch_copy_btn: 'Скопировать Email',
+                ch_wa_tag: 'Прямая линия 7x24',
+                ch_wa_title: 'Мгновенный чат в WhatsApp',
+                ch_wa_desc: 'Напишите напрямую специалисту по экспорту C5 для уточнения цен, наличия танк-контейнеров ISO и расписания судов.',
+                ch_wa_btn: 'Написать в WhatsApp',
+                ch_tpl_tag: 'Веб-почта / WeChat / Teams',
+                ch_tpl_title: 'Скопировать шаблон запроса',
+                ch_tpl_desc: 'Используете браузерную почту? Скопируйте готовый шаблон запроса ниже и вставьте в любое письмо.',
+                ch_tpl_btn: 'Скопировать шаблон RFQ',
                 footer_desc: 'Официальный экспортный портал Junyuan Petroleum Group по поставкам циклопентана, изопентана, н-пентана и смесей C5.',
                 footer_col2: 'Марки пентана',
                 footer_col3: 'Применение',
@@ -1713,8 +1650,7 @@
                 footer_addr: 'Адрес завода: No. 117, Guangqing Rd., Guangrao, Dongying, Shandong 257345 China',
                 footer_ports: 'Порты отгрузки: Циндао / Шанхай, Китай',
                 footer_pkg: 'Тара: Танк-контейнер UN T11 / Бочка ООН 200 л (125 / 130 / 150 кг)',
-                footer_dg: 'Опасный груз Класс 3 • Только промышленные B2B-поставки',
-                modal_title: 'Прямой запрос цены и COA от завода'
+                footer_dg: 'Опасный груз Класс 3 • Только промышленные B2B-поставки'
             },
             tr: {
                 top_bar_left: 'Junyuan Petroleum Group • Doğrudan C5 Alkan Üreticisi (800.000 Ton/Yıl)',
@@ -1812,19 +1748,24 @@
                 fac_ports_lbl: 'İhracat Limanları',
                 fac_btn: 'Denetim Planla veya Fabrika Teklifi Al',
                 fac_img_caption: 'Fraksiyonlama kuleleri, küresel ve silindirik tanklar ile Dongying, Shandong yeşil kimya üretim tesisi.',
-                rfq_tag: 'Doğrudan Fabrika İhracat Masası',
-                rfq_title: 'FOB / CIF Fiyat Teklifi ve Teknik COA İsteyin',
-                rfq_sub: 'Dongying ihracat ekibimizden 12 iş saati içinde resmi ticari teklif, Analiz Sertifikası (COA) ve SDS alın.',
-                lbl_product: 'Ürün / Karışım Sınıfı *',
-                lbl_pkg: 'Ambalaj ve Miktar *',
-                lbl_name: 'Yetkili Adı ve Ünvanı *',
-                lbl_company: 'Şirket Adı *',
-                lbl_email: 'Kurumsal E-posta *',
-                lbl_port: 'Varış Limanı / Incoterm *',
-                lbl_notes: 'Saflık / Nem / Karışım Oranı Talepleri',
-                btn_submit_rfq: 'Fabrikaya Doğrudan Talep Gönder',
-                rfq_ok_title: 'Talebiniz Junyuan İhracat Masasına İletildi',
-                rfq_ok_desc: 'Toplu alım talebiniz doğrudan Dongying ihracat ekibimize (info@junyuanpetroleumgroup.com) iletildi. Kayıtlarınız için özeti aşağıdan kopyalayabilirsiniz.',
+                rfq_tag: 'Doğrudan Fabrika İhracat Masası • Sıfır Gecikme',
+                rfq_title: 'Doğrudan FOB / CIF Fiyat Teklifi ve Teknik COA Masası',
+                rfq_sub: 'Dongying ihracat ekibimize doğrudan önceden doldurulmuş kurumsal e-posta veya anında WhatsApp mesajı göndermek için aşağıdan sınıf ve ambalaj seçin.',
+                lbl_product: '1. Ürün / Karışım Sınıfı Seçin',
+                lbl_pkg: '2. Ambalaj ve Hacim Seçin',
+                ch_email_tag: 'Resmi İhracat E-postası',
+                ch_email_title: 'Hazır E-posta Gönder',
+                ch_email_desc: 'Resmi FOB/CIF fiyatlandırması, COA ve SDS için ürün özellikleri doldurulmuş olarak e-posta uygulamanızı açar.',
+                ch_email_btn: 'E-posta Uygulamasını Aç',
+                ch_copy_btn: 'E-posta Adresini Kopyala',
+                ch_wa_tag: '7x24 Canlı İhracat Hattı',
+                ch_wa_title: 'Anında WhatsApp Sohbeti',
+                ch_wa_desc: 'Anlık spot fiyatlar, ISO tank uygunluğu ve gemi programları için doğrudan kıdemli C5 ihracat uzmanımıza yazın.',
+                ch_wa_btn: 'WhatsApp\'tan Şimdi Yazın',
+                ch_tpl_tag: 'Webmail / WeChat / Teams',
+                ch_tpl_title: 'Talep Şablonunu Kopyala',
+                ch_tpl_desc: 'Tarayıcı tabanlı e-posta mı kullanıyorsunuz? Yapılandırılmış talep şablonunu kopyalayıp herhangi bir e-postaya yapıştırın.',
+                ch_tpl_btn: 'RFQ Şablonunu Kopyala',
                 footer_desc: 'Junyuan Petroleum Group\'un yüksek saflıkta Siklopentan, İzopentan, n-Pentan ve özel C5 karışımları için küresel ihracat portalı.',
                 footer_col2: 'Pentan Sınıfları',
                 footer_col3: 'Uygulamalar',
@@ -1837,8 +1778,7 @@
                 footer_addr: 'Fabrika Adresi: No. 117, Guangqing Rd., Guangrao, Dongying, Shandong 257345 China',
                 footer_ports: 'Yükleme Limanları: Qingdao / Şanghay, Çin',
                 footer_pkg: 'Ambalaj: UN T11 ISO Tank / 200L UN Varil (125 / 130 / 150 kg)',
-                footer_dg: 'DG Sınıf 3 Yanıcı Sıvılar • Yalnızca Endüstriyel B2B İhracat',
-                modal_title: 'Doğrudan Fabrika Teklifi ve COA Talebi'
+                footer_dg: 'DG Sınıf 3 Yanıcı Sıvılar • Yalnızca Endüstriyel B2B İhracat'
             },
             pt: {
                 top_bar_left: 'Junyuan Petroleum Group • Fabricante Direto de Alcanos C5 (800.000 t/ano)',
@@ -1936,19 +1876,24 @@
                 fac_ports_lbl: 'Portos de Exportação',
                 fac_btn: 'Agendar Auditoria ou Cotação Direta da Fábrica',
                 fac_img_caption: 'Torres de fracionamento, tanques esféricos e atmosféricos e base química verde em Dongying, Shandong.',
-                rfq_tag: 'Mesa Direta de Exportação da Fábrica',
-                rfq_title: 'Solicitar Cotação FOB / CIF e COA Técnico',
-                rfq_sub: 'Receba proposta comercial formal, Certificado de Análise (COA) e ficha FISPQ/SDS em até 12 horas úteis.',
-                lbl_product: 'Produto / Grau do Blend *',
-                lbl_pkg: 'Embalagem e Volume *',
-                lbl_name: 'Nome e Cargo *',
-                lbl_company: 'Empresa *',
-                lbl_email: 'E-mail Corporativo *',
-                lbl_port: 'Porto de Destino / Incoterm *',
-                lbl_notes: 'Requisitos de Pureza / Umidade / Proporção',
-                btn_submit_rfq: 'Enviar Consulta Direta à Fábrica',
-                rfq_ok_title: 'Consulta Enviada à Equipe de Exportação Junyuan',
-                rfq_ok_desc: 'Sua solicitação foi transmitida diretamente para nossa equipe em Dongying (info@junyuanpetroleumgroup.com). Você também pode copiar o resumo abaixo para seus registros.',
+                rfq_tag: 'Mesa Direta de Exportação • Resposta Sem Atrasos',
+                rfq_title: 'Canal Direto de Cotação FOB / CIF e COA Técnico',
+                rfq_sub: 'Selecione o grau e embalagem abaixo para abrir um e-mail corporativo pré-preenchido ou chat instantâneo via WhatsApp com nossa equipe em Dongying.',
+                lbl_product: '1. Selecione Produto / Grau do Blend',
+                lbl_pkg: '2. Selecione Embalagem e Volume',
+                ch_email_tag: 'E-mail Oficial de Exportação',
+                ch_email_title: 'Enviar E-mail Pré-Preenchido',
+                ch_email_desc: 'Abre seu aplicativo de e-mail com especificações prontas para preços FOB/CIF, COA e FISPQ/SDS.',
+                ch_email_btn: 'Abrir E-mail e Enviar',
+                ch_copy_btn: 'Copiar Endereço de E-mail',
+                ch_wa_tag: 'Atendimento Direto 7x24',
+                ch_wa_title: 'Chat Instantâneo no WhatsApp',
+                ch_wa_desc: 'Fale diretamente com nosso especialista de exportação C5 para preços spot e disponibilidade de ISO Tanks.',
+                ch_wa_btn: 'Conversar no WhatsApp Agora',
+                ch_tpl_tag: 'Webmail / WeChat / Teams',
+                ch_tpl_title: 'Copiar Modelo de Consulta',
+                ch_tpl_desc: 'Usa webmail no navegador? Copie o modelo estruturado abaixo e cole em qualquer e-mail ou mensageiro.',
+                ch_tpl_btn: 'Copiar Modelo RFQ',
                 footer_desc: 'Portal global de exportação da Junyuan Petroleum Group para Ciclopentano, Isopentano, n-Pentano de alta pureza e blends C5 sob medida.',
                 footer_col2: 'Graus de Pentano',
                 footer_col3: 'Aplicações',
@@ -1961,8 +1906,7 @@
                 footer_addr: 'Endereço da Fábrica: No. 117, Guangqing Rd., Guangrao, Dongying, Shandong 257345 China',
                 footer_ports: 'Portos de Embarque: Qingdao / Xangai, China',
                 footer_pkg: 'Embalagem: ISO Tank UN T11 / Tambor ONU 200L (125 / 130 / 150 kg)',
-                footer_dg: 'Carga Perigosa Classe 3 • Exportação Industrial B2B Exclusiva',
-                modal_title: 'Solicitação Direta de Cotação e COA'
+                footer_dg: 'Carga Perigosa Classe 3 • Exportação Industrial B2B Exclusiva'
             }
         };
 
